@@ -12,7 +12,7 @@ This repository holds the public Android download only. It does not contain the 
 
 Latest release: [Rider Talk latest release](https://github.com/CrazyApps-vibe/rider-talk-releases/releases/latest)
 
-Direct APK for this version: [RiderTalk-v0.16.4.apk](https://github.com/CrazyApps-vibe/rider-talk-releases/releases/download/v0.16.4/RiderTalk-v0.16.4.apk)
+Direct APK for this version: [RiderTalk-v0.16.5.apk](https://github.com/CrazyApps-vibe/rider-talk-releases/releases/download/v0.16.5/RiderTalk-v0.16.5.apk)
 
 ## Install
 
@@ -26,13 +26,13 @@ A later update installs over this build only if it is signed with the same relea
 ## Features
 
 - Voice rooms for up to 10 riders, with large controls, a floating mute bubble, and a room that stays open when the screen turns off
-- Private rooms joined by invite link or QR, and public rooms listed with the host name and rider count
+- Private rooms joined by the 10-digit code, invite link, or QR, and public rooms listed with the host name and rider count
 - Quick pings: Stop, Fuel, Police ahead, Slow down, Regroup, and up to 3 custom pings
 - Ride mode with a large mute button, who is talking, and volume-key talk while that screen is open
 - Trip rooms with a name, start time, reminder, and invite
 - Regroup alerts with optional location sharing, distance and direction, and a small group map
 - SOS hold and countdown, plus optional crash detection that is off by default
-- End-to-end encryption for private rooms joined by invite link or QR
+- End-to-end encryption for private rooms. The host phone relays the room and can hear it, as a member. Firebase never sees audio or keys
 - Offline nearby rooms over a local hotspot, joined by QR, with no internet
 - English, Tamil, Hindi, and Kannada
 - In-app update check from this public releases page
@@ -48,6 +48,6 @@ The relay for networks that cannot connect directly is coming soon and is off in
 - Closing a room, or the last rider leaving, wipes the room record, member list, presence, connection-setup messages, block list, room code, and public listing.
 - Location sharing is off until a rider turns it on. Coordinates travel phone to phone. They are never written to Firebase.
 - Pings also travel phone to phone and are not stored in Firebase.
-- A private room invite carries a secret that is not stored in Firebase. The host phone forwards the encrypted audio and decrypts it only to play the room for the host.
+- End-to-end encrypted. The host's phone relays and can hear the room, as a member. Firebase never sees audio or keys. A rider can join a private room with the 10-digit code. The host phone sends the room key to that rider phone to phone.
 - Crash detection is off by default. Rider Talk is not an emergency service.
 - Checking for updates asks GitHub for the latest public release. That request does not include the display name, room code, or voice.
