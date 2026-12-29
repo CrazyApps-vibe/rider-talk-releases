@@ -12,7 +12,7 @@ This repository holds the public Android download only. It does not contain the 
 
 Latest release: [Rider Talk latest release](https://github.com/CrazyApps-vibe/rider-talk-releases/releases/latest)
 
-Direct APK for this version: [RiderTalk-v0.16.5.apk](https://github.com/CrazyApps-vibe/rider-talk-releases/releases/download/v0.16.5/RiderTalk-v0.16.5.apk)
+Direct APK for this version: [RiderTalk-v0.17.0.apk](https://github.com/CrazyApps-vibe/rider-talk-releases/releases/download/v0.17.0/RiderTalk-v0.17.0.apk)
 
 ## Install
 
@@ -36,6 +36,7 @@ A later update installs over this build only if it is signed with the same relea
 - Offline nearby rooms over a local hotspot, joined by QR, with no internet
 - English, Tamil, Hindi, and Kannada
 - In-app update check from this public releases page
+- Liquid Glass chrome on bars, cards, buttons, and sheets. Settings, Appearance, Glass effects can be Full, Reduced, or Off
 
 The relay for networks that cannot connect directly is coming soon and is off in this version.
 
@@ -51,3 +52,7 @@ The relay for networks that cannot connect directly is coming soon and is off in
 - End-to-end encrypted. The host's phone relays and can hear the room, as a member. Firebase never sees audio or keys. A rider can join a private room with the 10-digit code. The host phone sends the room key to that rider phone to phone.
 - Crash detection is off by default. Rider Talk is not an emergency service.
 - Checking for updates asks GitHub for the latest public release. That request does not include the display name, room code, or voice.
+
+## Changelog
+
+- 0.17.0: Liquid Glass chrome on bars, cards, buttons, and sheets. Glass effects can be Full, Reduced, or Off. Ride mode and Battery Saver use a flat tint.
