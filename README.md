@@ -12,7 +12,7 @@ This repository holds the public Android download only. It does not contain the 
 
 Latest release: [Rider Talk latest release](https://github.com/CrazyApps-vibe/rider-talk-releases/releases/latest)
 
-Direct APK for this version: [RiderTalk-v0.17.0.apk](https://github.com/CrazyApps-vibe/rider-talk-releases/releases/download/v0.17.0/RiderTalk-v0.17.0.apk)
+Direct APK for this version: [RiderTalk-v0.17.1.apk](https://github.com/CrazyApps-vibe/rider-talk-releases/releases/download/v0.17.1/RiderTalk-v0.17.1.apk)
 
 ## Install
 
@@ -55,4 +55,5 @@ The relay for networks that cannot connect directly is coming soon and is off in
 
 ## Changelog
 
+- 0.17.1: Light mode uses a light backdrop, dark text, and glass chrome that follows the theme. Status and navigation bars follow the theme. Offline actions are buttons. The tab bar clears the gesture area.
 - 0.17.0: Liquid Glass chrome on bars, cards, buttons, and sheets. Glass effects can be Full, Reduced, or Off. Ride mode and Battery Saver use a flat tint.
