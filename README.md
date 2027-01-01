@@ -12,7 +12,7 @@ This repository holds the public Android download only. It does not contain the 
 
 Latest release: [Rider Talk latest release](https://github.com/CrazyApps-vibe/rider-talk-releases/releases/latest)
 
-Direct APK for this version: [RiderTalk-v0.17.1.apk](https://github.com/CrazyApps-vibe/rider-talk-releases/releases/download/v0.17.1/RiderTalk-v0.17.1.apk)
+Direct APK for this version: [RiderTalk-v0.17.2.apk](https://github.com/CrazyApps-vibe/rider-talk-releases/releases/download/v0.17.2/RiderTalk-v0.17.2.apk)
 
 ## Install
 
@@ -55,5 +55,6 @@ The relay for networks that cannot connect directly is coming soon and is off in
 
 ## Changelog
 
+- 0.17.2: Fixes microphone foreground-service crash and makes Microphone mandatory before opening rooms. Makes the crash report card scrollable and dismissible. Fixes private room audio routing (AudioSwitch), reliable ordered control/key handshake, SDP deduplication, and encryption key-index sync. Makes the floating mute bubble reliably draggable with safe screen bounds. Adds Ride Mode custom pings and Liquid Glass polish across screens, sheets, and QR/trip flows.
 - 0.17.1: Light mode uses a light backdrop, dark text, and glass chrome that follows the theme. Status and navigation bars follow the theme. Offline actions are buttons. The tab bar clears the gesture area.
 - 0.17.0: Liquid Glass chrome on bars, cards, buttons, and sheets. Glass effects can be Full, Reduced, or Off. Ride mode and Battery Saver use a flat tint.
